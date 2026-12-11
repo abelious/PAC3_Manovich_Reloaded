@@ -1,4 +1,4 @@
-# Manovich Reloaded: The Volume i Moment Factory com a exemples contemporanis d'hibridació de mitjans
+# Manovich Reloaded: The Volume i Moment Factory com a exemples contemporanis d'hibridació de mitjans #
 
 ## Introducció
 
@@ -7,9 +7,7 @@ Lev Manovich argumenta a *El software toma el mando* (Manovich, 2013) que el sof
 Partint d'aquesta idea, aquest assaig analitza dos casos contemporanis que no apareixen a l'obra de Manovich però que exemplifiquen clarament el concepte d'hibridació de mitjans: **The Volume**, la tecnologia de producció virtual popularitzada per la sèrie *The Mandalorian*, i **Moment Factory**, estudi creatiu especialitzat en experiències immersives i projecció arquitectònica.
 
 Tots dos casos mostren com el programari actua com a element integrador de llenguatges anteriorment separats, generant noves formes de producció i experiència audiovisual.
-
----
-
+#
 # Cas 1: The Volume
 
 ## The Volume: quan el videojoc entra al plató de cinema
@@ -18,6 +16,8 @@ Tots dos casos mostren com el programari actua com a element integrador de lleng
 
 The Volume és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades.
 
+![The Volume](https://preview.redd.it/while-it-is-a-very-strong-piece-of-technology-i-am-glad-the-v0-oaygn59aupog1.jpeg?width=1080&crop=smart&auto=webp&s=7388e48c4a54bbbfee6966a5762836a66abcaf75)
+
 Segons l'article *The Volume: How The Mandalorian Revolutionized Filmmaking* (Shen, 2021), aquesta tecnologia sincronitza els moviments de la càmera amb els escenaris virtuals, fent que la perspectiva i la il·luminació s'adaptin en temps real. Això genera una major sensació de realisme i modifica profundament el procés de producció audiovisual.
 
 ### La hibridació de mitjans segons Manovich
@@ -25,6 +25,8 @@ Segons l'article *The Volume: How The Mandalorian Revolutionized Filmmaking* (Sh
 Mirant amb les ulleres de Manovich, *The Volume* és un exemple clar d'hibridació de mitjans perquè integra llenguatges i tècniques provinents de disciplines diferents. En aquest entorn convergeixen el cinema, l'animació digital, els videojocs, els efectes visuals, la fotografia digital i la programació informàtica.
 
 L'aspecte més significatiu és l'ús d'*Unreal Engine* (Epic Games, s.d.) dins de la producció cinematogràfica. Una eina concebuda per desenvolupar videojocs passa a ocupar un paper central en la creació d'escenaris digitals i entorns virtuals. Aquesta transferència tecnològica exemplifica la convergència de llenguatges i eines que Manovich associa als processos d'hibridació cultural.
+
+![The Volume 2](https://cdn2.unrealengine.com/dimension-dneg-content-03-1920x1080-6c6c2ada5c55.jpg?resize=1&w=1000)
 
 *The Volume* no és simplement una suma de cinema i videojoc. El resultat és un nou model de producció on els decorats digitals deixen de ser un element afegit en postproducció per formar part activa del rodatge.
 
@@ -44,7 +46,13 @@ Considero que *The Volume* és un dels exemples més interessants d'hibridació 
 
 Per aquest motiu, crec que *The Volume* podria formar part perfectament d'una hipotètica nova edició d'*El software toma el mando*, ja que mostra com el software actua com a espai de trobada entre disciplines que tradicionalment evolucionaven de manera separada.
 
----
+### Recursos multimèdia
+
+Vídeo: *The Virtual Production of The Mandalorian Season One*
+
+[![The Virtual Production of The Mandalorian Season One](https://img.youtube.com/vi/gUnxzVOs3rk/maxresdefault.jpg)](https://youtu.be/gUnxzVOs3rk?si=HtsRkkiP2tzq5ZCN)
+
+*Vídeo que mostra el procés de producció virtual utilitzat a la primera temporada de* The Mandalorian, *incloent l'ús de les pantalles LED, els entorns digitals generats amb Unreal Engine i el funcionament de The Volume.*
 
 ## Bibliografia
 
