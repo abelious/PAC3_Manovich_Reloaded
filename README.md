@@ -7,6 +7,7 @@ Lev Manovich argumenta a *El software toma el mando* (Manovich, 2013) que el sof
 Partint d'aquesta idea, aquest assaig analitza dos casos contemporanis que no apareixen a l'obra de Manovich però que exemplifiquen clarament el concepte d'hibridació de mitjans: **The Volume**, la tecnologia de producció virtual popularitzada per la sèrie *The Mandalorian*, i **Moment Factory**, estudi creatiu especialitzat en experiències immersives i projecció arquitectònica.
 
 Tots dos casos mostren com el programari actua com a element integrador de llenguatges anteriorment separats, generant noves formes de producció i experiència audiovisual.
+
 #
 # Cas 1: The Volume
 
@@ -53,8 +54,57 @@ Per aquest motiu, crec que *The Volume* podria formar part perfectament d'una hi
 Vídeo: *The Virtual Production of The Mandalorian Season One*
 
 [![The Virtual Production of The Mandalorian Season One](https://img.youtube.com/vi/gUnxzVOs3rk/maxresdefault.jpg)](https://youtu.be/gUnxzVOs3rk?si=HtsRkkiP2tzq5ZCN)
-
 *Vídeo que mostra el procés de producció virtual utilitzat a la primera temporada de* The Mandalorian, *incloent l'ús de les pantalles LED, els entorns digitals generats amb Unreal Engine i el funcionament de The Volume.*
+
+#
+# Cas 2: Moment Factory
+
+## Moment Factory: quan l'arquitectura es converteix en una experiència digital
+
+### Què és Moment Factory?
+
+Moment Factory és un estudi multimèdia canadenc fundat l'any 2001, especialitzat en la creació d'experiències immersives que combinen art, tecnologia i espais físics. Els seus projectes integren projeccions digitals, animació, il·luminació, música i programació informàtica per transformar edificis i altres entorns en experiències audiovisuals.
+
+![Aura](https://momentfactory.com/cdn/shop/files/KarelChladek-5286-WS.jpg?v=1715108056)
+*Imatge de la Basílica de Notre-Dame de Montreal. Font: momentfactory.com*
+
+Un dels seus projectes més representatius és **AURA**, una experiència immersiva creada a la Basílica de Notre-Dame de Mont-real. Mitjançant projeccions de llum, animacions digitals i música sincronitzada, l'interior de la basílica es transforma en un espectacle audiovisual que aprofita els elements arquitectònics de l'edifici.
+
+### La hibridació de mitjans segons Manovich
+
+Mirant amb les ulleres de Manovich, Moment Factory representa un exemple d'hibridació de mitjans perquè combina disciplines que tradicionalment han funcionat de manera independent, com l'arquitectura, el cinema, l'animació digital, la música i el disseny d'il·luminació.
+
+En el cas d'AURA, l'arquitectura deixa de ser un simple espai on es projecta una obra audiovisual i passa a formar part de la mateixa creació artística. Les columnes, els arcs i les voltes de la basílica s'integren en les projeccions, generant una experiència en què resulta difícil separar els elements físics dels digitals.
+
+Aquesta combinació exemplifica el concepte d'hibridació que descriu Manovich (2013), segons el qual el programari permet integrar tècniques i llenguatges procedents de diferents mitjans per crear noves formes d'expressió cultural.
+
+El resultat no és simplement una projecció de vídeo sobre un edifici, sinó una experiència audiovisual que només adquireix sentit en aquell espai arquitectònic concret.
+
+### El software pren el comandament
+
+Una de les característiques més interessants de Moment Factory és la importància del programari en la coordinació dels diferents elements de les seves instal·lacions.
+
+Mitjançant tècniques de *projection mapping*, les imatges digitals s'adapten a les formes i dimensions de les superfícies arquitectòniques. El programari permet sincronitzar les projeccions amb la música i la il·luminació, creant una experiència visual coherent.
+
+Aquesta capacitat de combinar diferents llenguatges dins d'un mateix sistema tecnològic es relaciona directament amb les idees de Manovich a *El software toma el mando* (2013).
+
+En aquest cas, el software no substitueix l'arquitectura tradicional, sinó que permet reinterpretar-la i dotar-la de noves possibilitats expressives.
+
+### Reflexió personal
+
+El que considero més interessant de Moment Factory és la seva capacitat per transformar espais arquitectònics que habitualment percebem com a elements estàtics en experiències audiovisuals dinàmiques.
+
+A diferència de *The Volume*, on la tecnologia s'utilitza principalment durant la producció cinematogràfica, en Moment Factory la hibridació es manifesta directament davant de l'espectador.
+
+Crec que aquest exemple també podria formar part d'una hipotètica nova edició d'*El software toma el mando*, perquè demostra que la hibridació digital no només transforma els mitjans audiovisuals, sinó també la nostra manera de percebre i experimentar els espais físics.
+
+### Recursos multimèdia
+
+Vídeo: *AURA | A luminous experience in the heart of Montreal's Notre-Dame Basilica*
+
+[![AuraVideo](https://momentfactory.com/cdn/shop/files/moment_factory_aura-1031-WS.jpg?v=1715108056)](https://youtu.be/FV3XdOda3zM?si=09WTD0_ib540Nl3)
+*Vídeo a youtube del canal oficial de Moment Factory.*
+
 
 ## Bibliografia
 
