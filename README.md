@@ -1,24 +1,28 @@
-# Manovich Reloaded: The Volume i Moment Factory com a exemples d'hibridació de mitjans #
+# Manovich Reloaded: The Volume i Moment Factory com a exemples d'hibridació de mitjans
+
+**Autor/a:** Abel Manzanera  
+**Assignatura - grau:** Cultura digital - Grau en Multimèdia  
+**Curs:** 2026/27  
+**Llicència:** [Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)
 
 ## Introducció
 
-Lev Manovich argumenta a *El software toma el mando* (Manovich, 2013) que el software ha esdevingut la infraestructura comuna sobre la qual convergeixen els diferents mitjans culturals. La fotografia, el cinema, l'animació, el disseny gràfic o l'arquitectura ja no funcionen com a disciplines independents, sinó que es transformen i es combinen gràcies al programari.
+Lev Manovich argumenta a *El software toma el mando* (Manovich, 2013) que el software ha esdevingut la infraestructura comuna sobre la qual convergeixen els diferents mitjans culturals. La fotografia, el cinema, l'animació, el disseny gràfic o l'arquitectura ja no funcionen com a disciplines independents, sinó que es transformen i es combinen gràcies al programari. Aquest procés és el que Manovich anomena **hibridació**.
 
 Partint d'aquesta idea, aquest assaig analitza dos casos contemporanis que no apareixen a l'obra de Manovich però que exemplifiquen clarament el concepte d'hibridació de mitjans: **The Volume**, la tecnologia de producció virtual popularitzada per la sèrie *The Mandalorian*, i **Moment Factory**, estudi creatiu especialitzat en experiències immersives i projecció arquitectònica.
 
 Tots dos casos mostren com el programari actua com a element integrador de llenguatges anteriorment separats, generant noves formes de producció i experiència audiovisual.
 
-#
 # Cas 1: The Volume
 
 ## The Volume: quan el videojoc entra al plató de cinema
 
 ### Què és The Volume?
 
-The Volume és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades.
+*The Volume* és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades i la seva il·luminació.
 
 ![The Volume](https://preview.redd.it/while-it-is-a-very-strong-piece-of-technology-i-am-glad-the-v0-oaygn59aupog1.jpeg?width=1080&crop=smart&auto=webp&s=7388e48c4a54bbbfee6966a5762836a66abcaf75)
-*Imatge de la grabació de una escena de The Mandalorian. Font: reedd.it.*
+*Imatge de la grabació d'una escena de The Mandalorian. Font: Reddit*
 
 Segons l'article *The Volume: How The Mandalorian Revolutionized Filmmaking* (Shen, 2021), aquesta tecnologia sincronitza els moviments de la càmera amb els escenaris virtuals, fent que la perspectiva i la il·luminació s'adaptin en temps real. Això genera una major sensació de realisme i modifica profundament el procés de producció audiovisual.
 
@@ -26,14 +30,12 @@ Segons l'article *The Volume: How The Mandalorian Revolutionized Filmmaking* (Sh
 
 Mirant amb les ulleres de Manovich, *The Volume* és un exemple clar d'hibridació de mitjans perquè integra llenguatges i tècniques provinents de disciplines diferents. En aquest entorn convergeixen el cinema, l'animació digital, els videojocs, els efectes visuals, la fotografia digital i la programació informàtica.
 
-L'aspecte més significatiu és l'ús d'*Unreal Engine* (Epic Games, s.d.) dins de la producció cinematogràfica. Una eina concebuda per desenvolupar videojocs passa a ocupar un paper central en la creació d'escenaris digitals i entorns virtuals. Aquesta transferència tecnològica exemplifica la convergència de llenguatges i eines que Manovich associa als processos d'hibridació cultural.
+L'aspecte més significatiu és l'ús d'*Unreal Engine* (Epic Games, s.d.) dins de la producció cinematogràfica. Una eina concebuda per desenvolupar videojocs passa a ocupar un paper central en la creació d'escenaris digitals i entorns virtuals. Aquesta convergència il·lustra el que Manovich descriu com a *deep remixability*: els decorats digitals deixen de ser una capa afegida a posteriori en la fase de postproducció per convertir-se en un element viu i reactiu dins del mateix plató.
 
 ![The Volume 2](https://cdn2.unrealengine.com/dimension-dneg-content-03-1920x1080-6c6c2ada5c55.jpg?resize=1&w=1000)
-*Imatge de la grabació de una escena amb The Volume. Font: unrealengine.com*
+*Imatge de la grabació d'una escena amb The Volume. Font: unrealengine.com*
 
-*The Volume* no és simplement una suma de cinema i videojoc. El resultat és un nou model de producció on els decorats digitals deixen de ser un element afegit en postproducció per formar part activa del rodatge.
-
-Una altra millora substancial es produeix en el treball interpretatiu. A diferència dels tradicionals fons verds, els actors poden veure l'entorn virtual que els envolta, fet que els permet situar-se millor dins de l'escena i interactuar de manera més natural amb l'espai representat. Aquesta característica contribueix a reduir la separació entre món físic i món digital, reforçant la idea d'hibridació de mitjans.
+A més, aquesta hibridació es recolza en dos principis clau dels nous mitjans definits per l'autor: la **variabilitat** i la **transcodificació**. L'escenari no és una imatge fixa pregravada, sinó un entorn programable que muta constantment segons les dades de posició que envia la càmera. D'altra banda, es produeix una millora substancial en el treball interpretatiu: en poder veure l'entorn virtual que els envolta, els actors interactuen de manera molt més orgànica amb l'espai, reduint la frontera entre el món físic i el digital.
 
 ### El software pren el comandament
 
@@ -56,39 +58,32 @@ Vídeo: *The Virtual Production of The Mandalorian Season One*
 [![The Virtual Production of The Mandalorian Season One](https://img.youtube.com/vi/gUnxzVOs3rk/maxresdefault.jpg)](https://youtu.be/gUnxzVOs3rk?si=HtsRkkiP2tzq5ZCN)
 *Vídeo que mostra el procés de producció virtual utilitzat a la primera temporada de* The Mandalorian, *incloent l'ús de les pantalles LED, els entorns digitals generats amb Unreal Engine i el funcionament de The Volume.*
 
-#
 # Cas 2: Moment Factory
 
 ## Moment Factory: quan l'arquitectura es converteix en una experiència digital
 
 ### Què és Moment Factory?
 
-Moment Factory és un estudi multimèdia canadenc fundat l'any 2001, especialitzat en la creació d'experiències immersives que combinen art, tecnologia i espais físics. Els seus projectes integren projeccions digitals, animació, il·luminació, música i programació informàtica per transformar edificis i altres entorns en experiències audiovisuals.
+Moment Factory és un estudi multimèdia canadenc fundat l'any 2001, especialitzat en la creació d'experiències immersives que combinen art, tecnologia i espais físics. Els seus projectes integren projeccions digitals de gran format, animació, disseny d'il·luminació, composició musical i programació interactiva per transformar edificis emblemàtics i entorns naturals en escenaris audiovisuals vius.
 
 ![Aura](https://momentfactory.com/cdn/shop/files/KarelChladek-5286-WS.jpg?v=1715108056)
 *Imatge de la Basílica de Notre-Dame de Montreal. Font: momentfactory.com*
 
-Un dels seus projectes més representatius és **AURA**, una experiència immersiva creada a la Basílica de Notre-Dame de Mont-real. Mitjançant projeccions de llum, animacions digitals i música sincronitzada, l'interior de la basílica es transforma en un espectacle audiovisual que aprofita els elements arquitectònics de l'edifici.
+Un dels seus projectes més representatius és **AURA**, una instal·lació immersiva permanent creada a l'interior de la Basílica de Notre-Dame de Mont-real. Mitjançant projeccions de llum sincronitzades amb música orquestral, l'arquitectura neogòtica de la basílica es transforma en un relat visual dinàmic que ressalta i reinterpreta els elements estructurals de l'edifici.
 
 ### La hibridació de mitjans segons Manovich
 
-Mirant amb les ulleres de Manovich, Moment Factory representa un exemple d'hibridació de mitjans perquè combina disciplines que tradicionalment han funcionat de manera independent, com l'arquitectura, el cinema, l'animació digital, la música i el disseny d'il·luminació.
+Mirant amb les ulleres de Manovich, Moment Factory representa un cas exemplar d'hibridació perquè integra disciplines que tradicionalment havien evolucionat per separat: l'arquitectura patrimonial, el cinema, l'animació digital, la música i l'enginyeria d'il·luminació.
 
-En el cas d'AURA, l'arquitectura deixa de ser un simple espai on es projecta una obra audiovisual i passa a formar part de la mateixa creació artística. Les columnes, els arcs i les voltes de la basílica s'integren en les projeccions, generant una experiència en què resulta difícil separar els elements físics dels digitals.
+En el cas d'AURA, l'arquitectura deixa de ser un simple contenidor passiu on es projecta una pel·lícula i passa a formar part activa de la mateixa obra. Les columnes, els arcs, els retaules i les voltes de la basílica funcionen com a superfícies escultòriques sobre les quals s'adapta el contingut digital, generant una fusió on resulta impossible dissociar la matèria física de la llum projectada.
 
-Aquesta combinació exemplifica el concepte d'hibridació que descriu Manovich (2013), segons el qual el programari permet integrar tècniques i llenguatges procedents de diferents mitjans per crear noves formes d'expressió cultural.
-
-El resultat no és simplement una projecció de vídeo sobre un edifici, sinó una experiència audiovisual que només adquireix sentit en aquell espai arquitectònic concret.
+Aquesta combinació respon directament al concepte de *deep remixability* de Manovich (2013): les propietats de l'espai físic (profunditat, textura, escala) es barregen amb les propietats dels mitjans digitals (moviment, canvi cromàtic, temporalitat). El resultat no és una simple projecció de vídeo sobre una paret, sinó un nou mitjà híbrid —l'arquitectura augmentada— que només adquireix ple sentit en aquell emplaçament concret.
 
 ### El software pren el comandament
 
-Una de les característiques més interessants de Moment Factory és la importància del programari en la coordinació dels diferents elements de les seves instal·lacions.
+El funcionament de les instal·lacions de Moment Factory depèn íntegrament de la capacitat del programari per coordinar llenguatges heterogenis. Mitjançant tècniques avançades de *projection mapping* (mapatge de projecció) i servidors multimèdia en temps real, el programari modela virtualment la geometria exacta de l'edifici per deformar i ajustar les imatges digitals a cada relleu arquitectònic.
 
-Mitjançant tècniques de *projection mapping*, les imatges digitals s'adapten a les formes i dimensions de les superfícies arquitectòniques. El programari permet sincronitzar les projeccions amb la música i la il·luminació, creant una experiència visual coherent.
-
-Aquesta capacitat de combinar diferents llenguatges dins d'un mateix sistema tecnològic es relaciona directament amb les idees de Manovich a *El software toma el mando* (2013).
-
-En aquest cas, el software no substitueix l'arquitectura tradicional, sinó que permet reinterpretar-la i dotar-la de noves possibilitats expressives.
+A més, el codi actua com a sistema nerviós central que sincronitza al mil·lisegon els projectors làser, els focus robotitzats i el so envoltant. Aplicant els principis de Manovich, observem com la **modularitat** (diferents pistes d'àudio, vídeo i dades d'il·luminació) s'unifica sota una mateixa interfície de control. El programari no substitueix l'arquitectura física, sinó que li atorga una capa dinàmica que transforma un monument estàtic en una narrativa temporal.
 
 ### Reflexió personal
 
@@ -103,17 +98,25 @@ Crec que aquest exemple també podria formar part d'una hipotètica nova edició
 Vídeo: *AURA | A luminous experience in the heart of Montreal's Notre-Dame Basilica*
 
 [![AuraVideo](https://momentfactory.com/cdn/shop/files/moment_factory_aura-1031-WS.jpg?v=1715108056)](https://youtu.be/FV3XdOda3zM?si=09WTD0_ib540Nl3)
-*Vídeo a youtube del canal oficial de Moment Factory.*
+*Vídeo a Youtube del canal oficial de Moment Factory.*
 
+## Conclusió
+
+L'anàlisi conjunta de *The Volume* i *Moment Factory* confirma la vigència de les tesis de Lev Manovich (2013) més d'una dècada després de la publicació d'*El software toma el mando*. Tot i operar en àmbits diferents —la producció cinematogràfica i les instal·lacions immersives—, tots dos casos evidencien que el programari s'ha consolidat com el llenguatge universal de la cultura contemporània. 
+
+Ja sigui portant la lògica del videojoc a un plató de cinema o dotant de moviment i narrativa a una catedral històrica, el codi permet hibridar el món físic i el digital fins a esborrar-ne les fronteres. En última instància, aquests exemples demostren que l'evolució dels nous mitjans ja no consisteix a inventar suports aïllats, sinó a remezclar profundament les tècniques existents mitjançant el programari.
 
 ## Bibliografia
 
-Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
+* Epic Games. (s.d.). *Virtual production*. Unreal Engine. Recuperat de https://www.unrealengine.com/en-US/virtual-production
+* Industrial Light & Magic. (s.d.). *StageCraft*. Recuperat de https://www.ilm.com/stagecraft/
+* Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
+* Moment Factory. (s.d.). *AURA at Notre-Dame Basilica of Montreal*. Recuperat de https://momentfactory.com/work/all/all/aura
+* Shen, M. (2021). *The Volume: How The Mandalorian Revolutionized Filmmaking*. Illumin. Recuperat de https://illumin.usc.edu/the-volume-how-the-mandalorian-revolutionized-filmmaking/
+* Microsoft Copilot: Revisió ortogràfica i gramatical dels textos i suport en la cerca.
 
-Epic Games. (s.d.). *Virtual production*. Unreal Engine. Recuperat de https://www.unrealengine.com/en-US/virtual-production
+##
 
-Shen, M. (2021). *The Volume: How The Mandalorian Revolutionized Filmmaking*. Illumin. Recuperat de https://illumin.usc.edu/the-volume-how-the-mandalorian-revolutionized-filmmaking/
-
-Industrial Light & Magic. (s.d.). *StageCraft*. Recuperat de https://www.ilm.com/stagecraft/
-
-Moment Factory. (s.d.). *Moment Factory*. Recuperat de https://momentfactory.com/
+<p align="center">
+  <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Llicència de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />Aquesta obra està subjecta a una llicència de <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Reconeixement-CompartirIgual 4.0 Internacional de Creative Commons</a>.
+</p>
