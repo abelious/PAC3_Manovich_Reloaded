@@ -21,7 +21,7 @@ Tots dos casos mostren com el programari actua com a element integrador de lleng
 
 ### Què és The Volume?
 
-*The Volume* és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades i la seva il·luminació.
+*The Volume* és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades, mentre que les pantalles LED contribueixen a il·luminar l'escena.
 
 ![The Volume](https://preview.redd.it/while-it-is-a-very-strong-piece-of-technology-i-am-glad-the-v0-oaygn59aupog1.jpeg?width=1080&crop=smart&auto=webp&s=7388e48c4a54bbbfee6966a5762836a66abcaf75)
 *Imatge de la gravació d'una escena de The Mandalorian. Font: reddit.com*
@@ -115,7 +115,7 @@ Ja sigui portant la lògica del videojoc a un plató de cinema o dotant de movim
 * Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 * Moment Factory. (s.d.). *AURA at Notre-Dame Basilica of Montreal*. Recuperat de https://momentfactory.com/work/all/all/aura
 * Shen, M. (2021). *The Volume: How The Mandalorian Revolutionized Filmmaking*. Illumin. Recuperat de https://illumin.usc.edu/the-volume-how-the-mandalorian-revolutionized-filmmaking/
-* Microsoft Copilot: Revisió ortogràfica i gramatical dels textos i suport en la cerca.
+* Microsoft Copilot. (2026). Eina d'intel·ligència artificial utilitzada com a suport per a la revisió ortogràfica, gramatical i així com per a la localització de fonts documentals.
 
 ##
 
