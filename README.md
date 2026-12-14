@@ -1,4 +1,5 @@
 
+
 # Manovich Reloaded: The Volume i Moment Factory com a exemples d'hibridació de mitjans
 
 **Autor/a:** Abel Manzanera  
@@ -21,7 +22,7 @@ Tots dos casos mostren com el programari actua com a element integrador de lleng
 
 ### Què és The Volume?
 
-*The Volume* és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades, mentre que les pantalles LED contribueixen a il·luminar l'escena.
+*The Volume* és una tecnologia de producció virtual desenvolupada per Industrial Light & Magic (Industrial Light & Magic, s.d.) i popularitzada gràcies a la sèrie *The Mandalorian*. Consisteix en un espai envoltat de pantalles LED que projecten escenaris generats digitalment en temps real. Aquests entorns es creen principalment amb *Unreal Engine* (Epic Games, s.d.), un motor gràfic desenvolupat inicialment per a la indústria del videojoc. A diferència dels fons verds, els actors poden veure l'escenari mentre actuen i la càmera registra directament les imatges projectades i la seva il·luminació.
 
 ![The Volume](https://preview.redd.it/while-it-is-a-very-strong-piece-of-technology-i-am-glad-the-v0-oaygn59aupog1.jpeg?width=1080&crop=smart&auto=webp&s=7388e48c4a54bbbfee6966a5762836a66abcaf75)
 *Imatge de la gravació d'una escena de The Mandalorian. Font: reddit.com*
@@ -53,7 +54,7 @@ Considero que *The Volume* és un dels exemples més interessants d'hibridació 
 
 Per aquest motiu, crec que *The Volume* podria formar part perfectament d'una hipotètica nova edició d'*El software toma el mando*, ja que mostra com el software actua com a espai de trobada entre disciplines que tradicionalment evolucionaven de manera separada.
 
-### Recursos multimèdia
+### Recurs multimèdia
 
 Vídeo: *The Virtual Production of The Mandalorian Season One*
 
@@ -95,7 +96,7 @@ A diferència de *The Volume*, on la tecnologia s'utilitza principalment durant 
 
 Crec que aquest exemple també podria formar part d'una hipotètica nova edició d'*El software toma el mando*, perquè demostra que la hibridació digital no només transforma els mitjans audiovisuals, sinó també la nostra manera de percebre i experimentar els espais físics.
 
-### Recursos multimèdia
+### Recurs multimèdia
 
 Vídeo: *AURA | A luminous experience in the heart of Montreal's Notre-Dame Basilica*
 
@@ -115,7 +116,7 @@ Ja sigui portant la lògica del videojoc a un plató de cinema o dotant de movim
 * Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 * Moment Factory. (s.d.). *AURA at Notre-Dame Basilica of Montreal*. Recuperat de https://momentfactory.com/work/all/all/aura
 * Shen, M. (2021). *The Volume: How The Mandalorian Revolutionized Filmmaking*. Illumin. Recuperat de https://illumin.usc.edu/the-volume-how-the-mandalorian-revolutionized-filmmaking/
-* Microsoft Copilot. (2026). Eina d'intel·ligència artificial utilitzada com a suport per a la revisió ortogràfica, gramatical i així com per a la localització de fonts documentals.
+* Microsoft Copilot: Revisió ortogràfica i gramatical dels textos i suport en la cerca.
 
 ##
 
